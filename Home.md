@@ -14,7 +14,7 @@ Está guía te ayudará a ensamblar y usar por primera vez la tarjeta **EL LAB: 
 
 # Hardware
 ### [Ensamblaje](https://github.com/EL-LAB/EL-LAB_Battery_Board/wiki/03.-Ensamblaje)
-* Prepara tú estación de trabajo
+* Prepara tu estación de trabajo
 * ¿Cómo iniciar?
   * Soldando las resistencias
   * Soldando los capacitores
